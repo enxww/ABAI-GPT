@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Training artifacts and local data
+data/
+models/
+outputs/
+checkpoints/
+*.pt
+*.pth
